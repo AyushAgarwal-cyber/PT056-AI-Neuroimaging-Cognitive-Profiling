@@ -83,10 +83,11 @@ PT056-AI-Neuroimaging-Cognitive-Profiling/
 ├── data/
 │   └── README.md              # Data description; do not add restricted raw data
 ├── notebooks/                 # Exploratory analysis and experiments
+│   └── Major_Project_Testing.ipynb  # Cleaned cognitive and demographic analysis
 ├── src/                       # Reusable data-processing and analysis code
 ├── results/                   # Approved aggregate tables and figures
 ├── reports/                   # Project report and review-paper sources
-└── requirements.txt           # Add after dependencies are finalised
+└── requirements.txt           # Python dependencies for the analysis notebook
 ```
 
 This is a proposed structure. Add directories and files as the corresponding project artefacts become available.
@@ -133,3 +134,8 @@ Execution instructions and dependency versions should be added after the analysi
 ---
 
 *This repository is intended for academic project documentation and research code. Results and methods should be updated as the project progresses and should reflect only analyses that have been implemented and verified.*
+
+
+## Running the analysis notebook
+
+Install the dependencies with `pip install -r requirements.txt`, then open `notebooks/Major_Project_Testing.ipynb` in Jupyter. The notebook expects authorised source and intermediate data files to be available locally; restricted participant-level datasets are not included in this repository.
