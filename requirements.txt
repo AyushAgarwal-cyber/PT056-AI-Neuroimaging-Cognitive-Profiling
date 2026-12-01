@@ -1,0 +1,13 @@
+# Initial environment for data preparation, statistical analysis,
+# visualisation, clustering, and Jupyter-based research.
+# Verify package versions against the scripts/notebooks before final submission.
+
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+jupyter
+ipykernel
