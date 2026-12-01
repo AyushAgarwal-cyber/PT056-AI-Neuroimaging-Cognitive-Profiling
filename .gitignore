@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Local datasets and participant-level data
+data/raw/
+data/restricted/
+data/private/
+*.sav
+*.dta
+*.sas7bdat
+*.parquet
+*.feather
+
+# Local outputs and temporary files
+outputs/tmp/
+*.log
+*.tmp
